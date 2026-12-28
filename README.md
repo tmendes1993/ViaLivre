@@ -11,3 +11,11 @@ Abrir dist/index.html diretamente num navegador. Não requer instalação. Para 
 
 ## Âmbito
 Os nove ecrãs A01–A09 seguem os fluxos da fase 8. Quatro locais de demonstração e horários relativos ao pedido, sem ligação a operadores, pagamentos ou notificações externas. A simulação sem rede funciona na aplicação aberta. O armazenamento local depende do navegador. Os resultados dos testes com utilizadores continuam por recolher.
+
+## Fase 13 — Iteração
+
+A referência para comparação é o commit 5922c74. Nesta versão, confirmar antes de concluir ou substituir a viagem. O cancelamento preserva o itinerário e os alertas. Sem rede, comparar a chegada programada (08:30) com a última previsão (08:40) e verificar a hora do aviso (08:22). Repetir a pesquisa às 22:59 para observar a mudança de dia após o replaneamento.
+
+O seletor de horário tem um visto e uma linha de contraste. Os botões de escolha comunicam o estado por aria-pressed. A navegação indica a área atual e inclui o número de avisos por ler. Testar com teclado e leitor de ecrã antes de concluir a validação de acessibilidade.
+
+Os testes em Node.js usam uma representação simplificada da página e dos diálogos. Não medem o comportamento do navegador nem o desempenho dos participantes. Aplicar o protocolo da Fase 12 separadamente a cada versão.
